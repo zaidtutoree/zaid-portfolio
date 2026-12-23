@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zaid Al Bahdl portfolio</title>
+<meta name="description" content="UX and product design portfolio of Zaid Al Bahdl: Doorlet, a folding scooter for commuting students, and Repo UK.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
+<style>
+/* Each band takes its project's own colours; the first and last take the portrait's: shirt blue, jacket brown. One palette in both themes. */
+:root{color-scheme:light;--shirt:#bdd3f3;--jacket:#2c1c15;--door:#5c3a2d;--sage:#dbe5df;--pine:#1c2b25;--blue:#2459c4;--night:#181d29;--red:#cf2f45}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:#fff;color:var(--jacket);font:17px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}
+h1,h2,h3{font-weight:600;letter-spacing:-.02em;line-height:1.06;text-wrap:balance}
+h2{font-size:clamp(34px,4.6vw,56px)} h3{font-size:clamp(23px,2.3vw,30px);line-height:1.15}
+p{max-width:64ch;text-wrap:pretty} img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:.2em} :focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.band{padding:clamp(56px,8vw,112px) max(5vw,20px)} .in{max-width:1240px;margin:auto}
+.head{display:grid;grid-template-columns:1.25fr 1fr;gap:20px clamp(28px,5vw,80px);align-items:end}
+.lead{font-size:clamp(18px,1.6vw,21px);line-height:1.5}
+.meta{font-size:15px;font-weight:500;margin-bottom:14px}
+.zoom{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;font:inherit;color:inherit;text-align:left}
+figcaption{font-size:15px;margin-top:10px}
+.part{margin-top:clamp(48px,6.5vw,88px)} .part>p{margin-top:12px}
+@media(max-width:760px){.head{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--shirt);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);min-height:min(720px,92vh)}
+.hero>div{display:flex;flex-direction:column;justify-content:space-between;gap:44px;padding:26px clamp(24px,5vw,72px) clamp(32px,4.5vw,64px) max(5vw,20px,calc((100vw - 1240px)/2))}
+.hero img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.hero nav{display:flex;flex-wrap:wrap;gap:0 24px;font-weight:500;font-size:16px}
+.hero nav a{padding:10px 0;text-decoration:none}.hero nav a:hover{text-decoration:underline}
+.hero h1{font-size:clamp(46px,7vw,92px);line-height:.98;letter-spacing:-.035em}
+.hero .lead{margin-top:24px;max-width:36ch;font-size:clamp(19px,1.9vw,24px);line-height:1.4}
+@media(max-width:620px){.hero{grid-template-columns:minmax(0,1fr)}.hero>div{gap:36px}.hero img{aspect-ratio:1/1}}
+</style>
+<header class="hero">
+  <div>
+    <nav aria-label="Projects"><a href="#doorlet">Doorlet</a><a href="#scooter">Folding scooter</a><a href="#repo">Repo UK</a><a href="#background">Background</a></nav>
+    <section>
+      <h1>Zaid<br>Al Bahdl</h1>
+      <p class="lead">UX and product designer with an engineering background, studying Design with Behaviour Science at Imperial College London.</p>
+    </section>
+  </div>
+  <img src="zaid.jpg" width="800" height="800" alt="Portrait of Zaid Al Bahdl in a blue shirt and brown jacket, in front of a red brick wall">
+</header>
+
+<main>
+<style>
+#doorlet{background:var(--door);color:#fff}
+#doorlet .meta{color:#f0d9cd}
+.phones{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:clamp(12px,1.6vw,22px);margin-top:20px}
+.figma{margin-top:clamp(36px,5vw,64px);font-size:19px;font-weight:600}
+.phones .zoom{border-radius:18px;overflow:hidden;background:#fff;padding:6px 6px 0;box-shadow:0 18px 40px #2a150c66}
+.phones img{width:100%}
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px clamp(24px,4vw,56px);margin-top:clamp(40px,5vw,64px)}
+.why p{margin-top:10px}
+@media(max-width:900px){.phones{grid-auto-columns:220px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*max(5vw,20px));padding:0 max(5vw,20px) 44px;scroll-padding-inline:max(5vw,20px)}.phones li{scroll-snap-align:start}}
+@media(max-width:760px){.why{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="doorlet"><div class="in">
+  <div class="head">
+    <div><p class="meta">Property management app</p><h2>Doorlet shows a landlord what needs doing today</h2></div>
+    <p class="lead">Rent, tenants, repairs and paperwork usually sit in separate places. Doorlet brings them into one mobile app built around five tabs, for people who manage a small portfolio themselves.</p>
+  </div>
+  <p class="figma">The app screens below are designed in Figma.</p>
+  <ul class="phones" style="list-style:none" tabindex="0" aria-label="Doorlet app screens"></ul>
+  <div class="why">
+    <div><h3>Rent comes first</h3><p>Home opens on what has been collected this month and what is still owed. The one late payment sits just below it, ready to act on.</p></div>
+    <div><h3>One status, everywhere</h3><p>A late payment is flagged in red on both Tenants and Rent. On Rent, the button to send a reminder is on the same screen as the problem.</p></div>
+    <div><h3>Occasional jobs stay close</h3><p>Inventories, invoices, e-signing and maintenance live under More, with counts showing anything pending so nothing gets lost there.</p></div>
+  </div>
+</div></section>
+
+<style>
+#scooter{background:#fff;color:var(--pine);padding-bottom:clamp(56px,7vw,96px)}
+#scooter .meta{color:var(--blue)}
+.pair{display:grid;gap:clamp(16px,2vw,28px);margin-top:28px;align-items:start}
+.maps{grid-template-columns:1.333fr 1.123fr}
+.pair img{width:100%}
+.card .zoom{border:1px solid #c9d4ce;background:#fff}
+.chain{margin-top:32px;border-top:2px solid var(--pine);list-style:none}
+.chain li{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px clamp(16px,3vw,44px);padding:18px 0;border-bottom:1px solid #c9d4ce}
+.chain b{display:block;font-size:14px;font-weight:600;color:#4d6158}
+.chain li>:last-child{font-weight:600}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px clamp(16px,3vw,44px);margin-top:28px}
+.facts strong{display:block;font-size:20px;font-weight:600;margin-bottom:4px}
+.picks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px clamp(16px,3vw,44px);margin-top:28px}
+.picks dt{font-size:15px;color:#4d6158}.picks dd{font-weight:600;line-height:1.35}
+@media(max-width:760px){.maps,.facts,.picks{grid-template-columns:minmax(0,1fr)}.chain li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="scooter"><div class="in">
+  <div class="head">
+    <div><p class="meta">Design Engineering Practice module, Imperial College London</p><h2>A scooter that turns into luggage for commuting students</h2></div>
+    <p class="lead">The brief was a foldable micro-mobility device for one user: a student who lives at home and travels between campus, work and town. I took it from research workshops to a working digital model.</p>
+  </div>
+
+  <div class="part">
+    <h3>Workshops to understand the commute</h3>
+    <p>I used empathy mapping and journey mapping workshops to follow the student through a full day. The empathy map began as sticky notes on paper, then I typed it up so every note could be read and traced.</p>
+    <div class="pair maps">
+      <figure class="card"><button class="zoom" data-full="empathy-full.webp" data-w="2037"><img src="empathy-paper.webp" width="768" height="576" loading="lazy" alt="Handmade empathy map on a large sheet of paper, with coloured sticky notes under Says, Thinks, Does and Feels"></button><figcaption>The map as made in the workshop</figcaption></figure>
+      <figure class="card"><button class="zoom" data-full="empathy-full.webp" data-w="2037"><img src="empathy-typed.webp" width="629" height="560" loading="lazy" alt="Typed version of the empathy map for the commuting student, with 12 notes in each of four quadrants"></button><figcaption>The same map, typed up</figcaption></figure>
+    </div>
+    <ul class="chain">
+      <li><span><b>Note on the map</b>“There is never anywhere to park”</span><span><b>Need</b>Can stay with the user inside buildings</span><span><b>In the design</b>Folds up and comes indoors</span></li>
+      <li><span><b>Note on the map</b>“I can’t carry this up the stairs”</span><span><b>Need</b>Takes little effort to move when not ridden</span><span><b>In the design</b>Rolls behind you on a pull-out handle</span></li>
+      <li><span><b>Note on the map</b>“I can’t drive home tonight”</span><span><b>Need</b>Is still useful when the user should not ride</span><span><b>In the design</b>Walks home with you as luggage</span></li>
+    </ul>
+  </div>
+
+  <div class="part">
+    <h3>Needs first, with no solution in them</h3>
+    <p>I turned the scenario into ten user needs under four headings, following Ulrich and Eppinger’s method. Each one says what the student needs and never how to deliver it, so the form of the vehicle stayed open. I then rated importance and sorted the needs with the Kano model.</p>
+    <figure class="card" style="margin-top:28px"><button class="zoom" data-full="needs-page.webp" data-w="1503"><img src="needs-page.webp" width="1503" height="1084" loading="lazy" style="width:100%" alt="Portfolio page showing the commuting student scenario, a need hierarchy of four main needs and ten sub-needs with importance scores and Kano categories, the Kano model chart and the value proposition"></button><figcaption>Page 1 of my Design Engineering Practice A3 report: scenario, need hierarchy, Kano model and value proposition</figcaption></figure>
+    <div class="facts">
+      <p><strong>Must be there</strong>Moving through busy indoor spaces, coping with kerbs and slopes, and being visible after dark.</p>
+      <p><strong>Better the more it does</strong>Staying with the user indoors, switching quickly between riding and not riding, and going on a bus or train.</p>
+      <p><strong>Unexpected delight</strong>Being useful when you shouldn’t ride, and letting you travel home alongside friends.</p>
+    </div>
+  </div>
+
+  <div class="part">
+    <h3>49 sketches, one chosen route</h3>
+    <p>I split the scooter into seven design questions and sketched seven answers to each. Every column is a complete concept, which made the options easy to compare. I selected column seven, the front-fold luggage scooter.</p>
+    <figure class="card" style="margin-top:28px"><button class="zoom" data-full="ideation.webp" data-w="1525"><img src="ideation.webp" width="1525" height="1093" loading="lazy" style="width:100%" alt="Portfolio page with a seven by seven grid of scooter sketches covering vehicle, fold, hinge, stem, locks and pull method, with the chosen seventh column outlined in blue"></button><figcaption>Systematic sketch exploration, with the chosen direction outlined in blue</figcaption></figure>
+    <dl class="picks">
+      <div><dt>Fold</dt><dd>The whole front end folds back at one hinge</dd></div>
+      <div><dt>Stem</dt><dd>Round tubes slide through a lock collar</dd></div>
+      <div><dt>Pull</dt><dd>A luggage handle slides out of the deck front</dd></div>
+      <div><dt>Locks</dt><dd>The same twist-lock pin secures the stem and the fold</dd></div>
+    </dl>
+  </div>
+</div></section>
+
+<style>
+.model{background:var(--sage);color:var(--pine)}
+.model .zoom{margin-top:clamp(28px,4vw,48px);border-radius:14px;overflow:hidden;box-shadow:0 20px 50px #1c2b2533}
+.model img{width:100%}
+.steps{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px clamp(16px,3vw,40px);margin-top:36px}
+.steps li{border-top:3px solid var(--blue);padding-top:14px}
+.steps strong{display:block;font-size:20px;font-weight:600;margin-bottom:4px}
+@media(max-width:760px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:420px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band model" aria-labelledby="mh"><div class="in">
+  <div class="head">
+    <h2 id="mh">A full digital model that shows it</h2>
+    <p class="lead">Still drawings couldn’t explain the fold, so I developed an animated 3D model of the whole scooter for my presentation. It runs through eight chapters, from riding to rolling it like a suitcase, with an x-ray view of the parts inside.</p>
+  </div>
+  <figure><button class="zoom" data-full="model.webp" data-w="2048"><img src="model.webp" width="2048" height="1185" loading="lazy" alt="Interactive 3D model of the A7 scooter, folded and tilted onto its small rear wheels with the blue pull handle extended, beside a list of eight chapters"></button><figcaption>The model at chapter six, “Pull like luggage”. Parts that move are shown in blue.</figcaption></figure>
+  <ol class="steps">
+    <li><strong>Lower the stem</strong>Release the twist pin and slide the tubes down.</li>
+    <li><strong>Fold the grips</strong>Sprung collars let both grips fold in.</li>
+    <li><strong>Fold the front</strong>The front end swings back over the deck.</li>
+    <li><strong>Pull and roll</strong>Draw out the handle, tilt, and walk.</li>
+  </ol>
+</div></section>
+
+<style>
+#repo{background:var(--night);color:#fff}
+#repo .meta{color:#c5cbd9}
+#repo .shot{display:block;margin-top:clamp(36px,5vw,64px);border-radius:12px;overflow:hidden;border:1px solid #475069}
+#repo img{width:100%}
+.split{display:grid;grid-template-columns:auto 1fr 1fr;gap:28px clamp(28px,5vw,72px);margin-top:clamp(36px,5vw,60px);align-items:start}
+.big{font-size:clamp(84px,11vw,148px);font-weight:600;line-height:.8;letter-spacing:-.05em}
+.big span{display:block;font-size:17px;font-weight:500;letter-spacing:0;line-height:1.4;margin-top:20px}
+.split p{margin-top:10px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;border-radius:8px;background:var(--red);color:#fff;font-weight:600;text-decoration:none;margin-top:24px;overflow-wrap:anywhere}
+.btn:hover{background:#b32439}#repo :focus-visible,#doorlet :focus-visible{outline-color:#fff}
+@media(max-width:760px){.split{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="repo"><div class="in">
+  <div class="head">
+    <div><p class="meta">Live digital property app, designed and developed by me</p><h2>Repo UK helps buyers find repossessed homes</h2></div>
+    <div><p class="lead">A search platform for repossessed and below market value homes across the UK. I designed the interface, built the product and run it today.</p><a class="btn" href="https://repossessedhousesforsaleuk.co.uk" target="_blank" rel="noopener">Visit repossessedhousesforsaleuk.co.uk</a></div>
+  </div>
+  <button class="zoom shot" data-full="repo.webp" data-w="2095"><img src="repo.webp" width="2095" height="1228" loading="lazy" alt="Repo UK home page with a large property search box over a terraced street, and the latest properties below, each tagged with its discount"></button>
+  <div class="split">
+    <p class="big" style="margin:0">~80<span>users on the live site</span></p>
+    <div><h3>Search is the first thing you see</h3><p>Visitors can type an address, city or postcode straight away, or tap a popular city if they are still exploring.</p></div>
+    <div><h3>The discount leads each listing</h3><p>Every card shows how far below market value the home is, so buyers can compare deals before opening one. A 48-hour free trial lets them try it first.</p></div>
+  </div>
+</div></section>
+</main>
+
+<style>
+#background{background:var(--shirt)}
+.cv{list-style:none;margin-top:clamp(28px,4vw,48px);border-top:2px solid var(--jacket)}
+.cv li{display:grid;grid-template-columns:1fr 1.4fr;gap:4px clamp(20px,4vw,56px);padding:20px 0;border-bottom:1px solid #2c1c1540}
+.cv strong{font-size:20px;font-weight:600;line-height:1.3}
+.end{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;margin-top:40px;font-weight:500}
+@media(max-width:620px){.cv li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer class="band" id="background"><div class="in">
+  <h2>Background</h2>
+  <ul class="cv">
+    <li><strong>MSc Design with Behaviour Science</strong><span>Imperial College London, Dyson School of Design Engineering. Started autumn 2026.</span></li>
+    <li><strong>Product Change Control Engineer</strong><span>Caterpillar Inc. Worked on the Perkins 4000 series engine and built Power BI dashboards for engineering change and quality data.</span></li>
+    <li><strong>BEng Electrical and Electronic Engineering</strong><span>University of Southampton. First Class Honours.</span></li>
+  </ul>
+  <p class="end"><span>Zaid Al Bahdl</span><a href="#doorlet">Back to the projects</a></p>
+</div></footer>
+
+<style>
+dialog{border:0;padding:0;margin:auto;width:min(96vw,2100px);max-width:none;height:94vh;max-height:none;background:#fff;color:#111;border-radius:10px;overflow:hidden}
+dialog::backdrop{background:#0b0e14cc}
+dialog>div{height:100%;overflow:auto;padding-top:60px}
+dialog img{max-width:none;margin:auto}
+dialog button{position:absolute;top:8px;right:12px;min-height:44px;padding:0 18px;border:0;border-radius:8px;background:#181d29;color:#fff;font:600 16px "Hanken Grotesk",system-ui,sans-serif;cursor:pointer}
+</style>
+<dialog id="box" aria-label="Larger image"><button id="shut" autofocus>Close</button><div><img id="big" alt=""></div></dialog>
+
+<script>
+{
+  const screens=[['home','Home: rent collected this month, quick actions and what needs attention'],['properties','Properties: three buildings with address, occupancy and monthly rent'],['tenants','Tenants: four tenants with their rent status and an upcoming renewal'],['rent','Rent: collected and outstanding totals, with each payment for October'],['more','More: inventory, invoices, statements, e-signing, maintenance and documents']];
+  document.querySelector('.phones').innerHTML=screens.map(([n,a])=>`<li><button class="zoom" data-full="doorlet-all.webp" data-w="1297"><img src="doorlet-${n}.webp" width="220" height="492" alt="${a}"></button></li>`).join('');
+  const box=document.getElementById('box'),big=document.getElementById('big');
+  for(const b of document.querySelectorAll('[data-full]'))b.addEventListener('click',()=>{
+    big.src=b.dataset.full;big.alt=b.querySelector('img').alt;
+    // fit wide windows, but never shrink detail pages below a readable size on phones
+    big.style.width=`max(min(100%,${b.dataset.w}px),${Math.min(1100,b.dataset.w)}px)`;
+    box.showModal();
+  });
+  document.getElementById('shut').addEventListener('click',()=>box.close());
+  box.addEventListener('click',e=>{if(e.target===box)box.close()});
+}
+</script>
+</body>
+</html>
