@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Zaid Al Bahdl portfolio</title>
-<meta name="description" content="UX and product design portfolio of Zaid Al Bahdl: Doorlet, a folding scooter for commuting students, and Repo UK.">
+<meta name="description" content="UX and product design portfolio of Zaid Al Bahdl: Doorlet, a folding scooter for commuting students, a custom-fit helmet, and Repo UK.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
@@ -104,6 +104,17 @@ figcaption{font-size:15px;margin-top:10px}
   </div>
 
   <div class="part">
+    <h3>Needs first, with no solution in them</h3>
+    <p>I turned the scenario into ten user needs under four headings, following Ulrich and Eppinger’s method. Each one says what the student needs and never how to deliver it, so the form of the vehicle stayed open. I then rated importance and sorted the needs with the Kano model.</p>
+    <figure class="card" style="margin-top:28px"><button class="zoom" data-full="needs-page.webp" data-w="1503"><img src="needs-page.webp" width="1503" height="1084" loading="lazy" style="width:100%" alt="Portfolio page showing the commuting student scenario, a need hierarchy of four main needs and ten sub-needs with importance scores and Kano categories, the Kano model chart and the value proposition"></button><figcaption>Page 1 of my Design Engineering Practice A3 report: scenario, need hierarchy, Kano model and value proposition</figcaption></figure>
+    <div class="facts">
+      <p><strong>Must be there</strong>Moving through busy indoor spaces, coping with kerbs and slopes, and being visible after dark.</p>
+      <p><strong>Better the more it does</strong>Staying with the user indoors, switching quickly between riding and not riding, and going on a bus or train.</p>
+      <p><strong>Unexpected delight</strong>Being useful when you shouldn’t ride, and letting you travel home alongside friends.</p>
+    </div>
+  </div>
+
+  <div class="part">
     <h3>Workshops to understand the commute</h3>
     <p>I used empathy mapping and journey mapping workshops to follow the student through a full day. The empathy map began as sticky notes on paper, then I typed it up so every note could be read and traced.</p>
     <div class="pair maps">
@@ -115,17 +126,6 @@ figcaption{font-size:15px;margin-top:10px}
       <li><span><b>Note on the map</b>“I can’t carry this up the stairs”</span><span><b>Need</b>Takes little effort to move when not ridden</span><span><b>In the design</b>Rolls behind you on a pull-out handle</span></li>
       <li><span><b>Note on the map</b>“I can’t drive home tonight”</span><span><b>Need</b>Is still useful when the user should not ride</span><span><b>In the design</b>Walks home with you as luggage</span></li>
     </ul>
-  </div>
-
-  <div class="part">
-    <h3>Needs first, with no solution in them</h3>
-    <p>I turned the scenario into ten user needs under four headings, following Ulrich and Eppinger’s method. Each one says what the student needs and never how to deliver it, so the form of the vehicle stayed open. I then rated importance and sorted the needs with the Kano model.</p>
-    <figure class="card" style="margin-top:28px"><button class="zoom" data-full="needs-page.webp" data-w="1503"><img src="needs-page.webp" width="1503" height="1084" loading="lazy" style="width:100%" alt="Portfolio page showing the commuting student scenario, a need hierarchy of four main needs and ten sub-needs with importance scores and Kano categories, the Kano model chart and the value proposition"></button><figcaption>Page 1 of my Design Engineering Practice A3 report: scenario, need hierarchy, Kano model and value proposition</figcaption></figure>
-    <div class="facts">
-      <p><strong>Must be there</strong>Moving through busy indoor spaces, coping with kerbs and slopes, and being visible after dark.</p>
-      <p><strong>Better the more it does</strong>Staying with the user indoors, switching quickly between riding and not riding, and going on a bus or train.</p>
-      <p><strong>Unexpected delight</strong>Being useful when you shouldn’t ride, and letting you travel home alongside friends.</p>
-    </div>
   </div>
 
   <div class="part">
@@ -163,6 +163,25 @@ figcaption{font-size:15px;margin-top:10px}
     <li><strong>Fold the front</strong>The front end swings back over the deck.</li>
     <li><strong>Pull and roll</strong>Draw out the handle, tilt, and walk.</li>
   </ol>
+</div></section>
+
+<style>
+#helmet{background:#fff;color:var(--pine);padding:clamp(40px,5vw,64px) max(5vw,20px)}
+#helmet .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:20px clamp(28px,5vw,72px);align-items:center;padding-top:clamp(32px,4vw,48px);border-top:1px solid #c9d4ce}
+#helmet h3{font-size:clamp(22px,2.1vw,28px)}
+#helmet .meta{color:var(--blue);margin-bottom:10px}
+#helmet p{font-size:16px;margin-top:10px}
+#helmet .zoom{border:1px solid #c9d4ce;border-radius:10px;overflow:hidden;background:#fff}
+#helmet img{width:100%}
+@media(max-width:760px){#helmet .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="helmet" aria-labelledby="hh"><div class="in">
+  <div>
+    <p class="meta">MSc project, modelled in Fusion 360</p>
+    <h3 id="hh">A custom-fit protective helmet for patients after decompressive craniectomy</h3>
+    <p>Designed in Fusion 360 during my MSc. The 3D-printed shell is fitted to each patient's head scan, with a graded gyroid liner, vents, strap slots and a pocket for a sensor.</p>
+  </div>
+  <figure><button class="zoom" data-full="helmet.png" data-w="910"><img src="helmet.png" width="910" height="228" loading="lazy" alt="Three views of the helmet: the shell from the front-left with vents, rolled rim and strap slots; the back with a charge port and patient ID; and the printed underside showing the 3 mm shell, sensor pocket and graded gyroid liner"></button><figcaption>Shell, back and printed underside, with the main features labelled</figcaption></figure>
 </div></section>
 
 <style>
